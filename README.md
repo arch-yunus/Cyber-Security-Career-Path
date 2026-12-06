@@ -175,3 +175,7 @@ Siz de bu yol haritasını geliştirmek isterseniz:
 **"Sektör statik değil, dinamiktir. En büyük aracınız merakınızdır."**
 
 ---
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
